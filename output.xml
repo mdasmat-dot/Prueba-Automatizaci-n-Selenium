@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<testsuites>
+  <testsuite name="Demo Web Aplicacion OpenCart" tests="1">
+    <testcase classname="Demo Web Aplicacion OpenCart" name="Login Exitoso -- @1.1 " time="28.15855574607849"/>
+  </testsuite>
+</testsuites>

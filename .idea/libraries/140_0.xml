@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="140.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/src/test/resources/drivers/chrome/140.0.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

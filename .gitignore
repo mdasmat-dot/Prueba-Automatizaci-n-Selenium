@@ -1,0 +1,7 @@
+node_modules/
+allure-results/
+allure-report/
+screenshots/
+Evidencias/
+**/__pycache__/
+geckodriver.log

@@ -1,0 +1,111 @@
+[
+{
+  "elements": [
+    {
+      "keyword": "Scenario Outline",
+      "location": "src/test/features/demoWeb.feature:26",
+      "name": "Login Exitoso -- @1.1 ",
+      "status": "passed",
+      "steps": [
+        {
+          "keyword": "Given",
+          "location": "src/test/features/demoWeb.feature:18",
+          "match": {
+            "arguments": [
+              {
+                "name": "datos",
+                "value": "1"
+              }
+            ],
+            "location": "src/test/features/steps/steps_registro.py:5"
+          },
+          "name": "Usuario ingresa a la web de OpenCart2 \"1\"",
+          "result": {
+            "duration": 23.349621772766113,
+            "status": "passed"
+          },
+          "step_type": "given"
+        },
+        {
+          "keyword": "When",
+          "location": "src/test/features/demoWeb.feature:19",
+          "match": {
+            "arguments": [],
+            "location": "src/test/features/steps/steps_login.py:5"
+          },
+          "name": "Usuario da click en la opcion Login",
+          "result": {
+            "duration": 2.715301036834717,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "src/test/features/demoWeb.feature:20",
+          "match": {
+            "arguments": [
+              {
+                "name": "datos",
+                "value": "1"
+              }
+            ],
+            "location": "src/test/features/steps/steps_login.py:13"
+          },
+          "name": "Usuario ingesa su correo \"1\"",
+          "result": {
+            "duration": 0.3442373275756836,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "And",
+          "location": "src/test/features/demoWeb.feature:21",
+          "match": {
+            "arguments": [
+              {
+                "name": "datos",
+                "value": "1"
+              }
+            ],
+            "location": "src/test/features/steps/steps_login.py:22"
+          },
+          "name": "Usuario ingresa su contrase\u00f1a \"1\"",
+          "result": {
+            "duration": 0.30898165702819824,
+            "status": "passed"
+          },
+          "step_type": "when"
+        },
+        {
+          "keyword": "Then",
+          "location": "src/test/features/demoWeb.feature:22",
+          "match": {
+            "arguments": [],
+            "location": "src/test/features/steps/steps_login.py:31"
+          },
+          "name": "Se verifica el Login correcto",
+          "result": {
+            "duration": 1.4404139518737793,
+            "status": "passed"
+          },
+          "step_type": "then"
+        }
+      ],
+      "tags": [
+        "Login",
+        "Demo",
+        "xc-Data",
+        "pg-Login"
+      ],
+      "type": "scenario"
+    }
+  ],
+  "keyword": "Feature",
+  "location": "src/test/features/demoWeb.feature:1",
+  "name": "Demo Web Aplicacion OpenCart",
+  "status": "passed",
+  "tags": []
+}
+]
